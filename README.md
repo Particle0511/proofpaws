@@ -6,7 +6,7 @@ Kaggle PetFinder.my "AI Fur Good" hackathon.
 **Payments in this demo are simulated. No real money moves.**
 
 - Live demo (Hugging Face Space): `https://huggingface.co/spaces/particl3/proofpaws`
-- Kaggle notebook (data analysis and model): `https://www.kaggle.com/code/sandeshjadhavsandesh/proofpaws-model`
+- Kaggle notebook (data analysis and model): `https://www.kaggle.com/code/sandeshjadhavsandesh/notebookb54c2f6dc7`
 
 ## What it does
 
