@@ -1,0 +1,7 @@
+gradio
+lightgbm==4.6.0
+scikit-learn==1.6.1
+pandas==2.3.3
+numpy==2.1.3
+pillow
+joblib
